@@ -1,0 +1,38 @@
+.multiple-hooks-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.multiple-hooks-container h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.navigation-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #3498db;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.navigation-button:hover:not(:disabled) {
+    background-color: #2980b9;
+}
+
+.navigation-button:disabled {
+    background-color: #bdc3c7;
+    cursor: not-allowed;
+}
